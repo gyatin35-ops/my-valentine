@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Will You Be My Valentine?</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      font-family: 'Georgia', serif;
+      text-align: center;
+      padding: 40px;
+      color: #5a2a2a;
+    }
+    h1 {
+      font-size: 36px;
+    }
+    p {
+      font-size: 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+    button {
+      margin: 20px;
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      background-color: #ff4d6d;
+      color: white;
+    }
+    button:hover {
+      background-color: #e63950;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💖 Will You Be My Valentine? 💖</h1>
+
+  <p>
+    It’s been more than a year, and somehow you still feel like home.  
+    You’re my comfort, my calm, and my favorite person.  
+    This Valentine’s Day, I just want to choose you — the way I already do, every day.
+  </p>
+
+  <br><br>
+
+  <button onclick="yes()">YES ❤️</button>
+  <button onclick="yes()">ALWAYS 💖</button>
+
+  <script>
+    function yes() {
+      document.body.innerHTML = `
+        <h1>🥰 You Made My Heart Smile</h1>
+        <p>
+          Thank you for choosing me.  
+          This Valentine’s — and always — it’s you. ❤️
+        </p>
+      `;
+    }
+  </script>
+
+</body>
+</html>
